@@ -1,2 +1,2 @@
-# github-practice
+# gitHub-practice
 learning Github
